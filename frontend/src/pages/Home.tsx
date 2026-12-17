@@ -71,7 +71,7 @@ export default function Home() {
             </div>
 
             {/* Live chart with floating alert and result */}
-            <div className="relative min-w-0 sm:pb-16">
+            <div className="relative min-w-0 sm:pb-24">
               <div className="rounded-[18px] border border-white/15 bg-[#0b0b0b] p-2.5 shadow-[0_40px_120px_rgba(34,197,94,0.10)]">
                 <div className="overflow-hidden rounded-[10px] border border-white/10 bg-[#0f0f0f]">
                   <div className="flex items-center justify-between gap-3 border-b border-white/10 px-4 py-3">
