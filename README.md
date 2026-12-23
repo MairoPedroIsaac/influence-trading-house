@@ -77,7 +77,7 @@ sequenceDiagram
 | Backend | Django 5.2, Django REST Framework, SimpleJWT, Google sign in |
 | Database | PostgreSQL 16 |
 | File storage | S3 API (RustFS locally, Amazon S3 on AWS) |
-| Trading | MQL5: the ITH Reporter EA, BTMM indicator, BTMM and InfluenceX EAs |
+| Trading | MQL5: the ITH Reporter EA (sends trades from MT5 to the API) |
 | DevOps | Docker Compose, GitHub Actions CI (tests, migrations check, lint, build) |
 | Cloud (next) | AWS, Terraform |
 
@@ -121,7 +121,7 @@ influence-trading-house/
 │   ├── apps/users/     accounts, Google sign in, profile photos
 │   └── apps/journal/   trades, strategies, MT5 keys and sync
 ├── frontend/           React website
-├── mql5/               MT5 Reporter, indicator and EAs
+├── mql5/               ITH_Reporter.mq5 (sends MT5 trades to the API)
 ├── docker-compose.yml  PostgreSQL and S3 storage for local work
 └── .github/workflows/  CI
 ```

@@ -53,3 +53,8 @@ htmlcov/
 
 # Screenshots from Claude (keep out of the repo)
 Claude outputs/
+
+# Private trading strategies (indicators and EAs) stay off GitHub.
+# Only the trade Reporter is public.
+mql5/*
+!mql5/ITH_Reporter.mq5
